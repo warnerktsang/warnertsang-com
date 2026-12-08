@@ -1,5 +1,10 @@
 ---
-const { title = 'Warner Tsang' } = Astro.props;
+const {
+	title = 'Warner Tsang',
+	description = 'Personal project index for Warner Tsang.',
+	noIndex = false,
+	bodyClass,
+} = Astro.props;
 ---
 
 <!doctype html>
@@ -10,13 +15,11 @@ const { title = 'Warner Tsang' } = Astro.props;
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<link rel="icon" href="/favicon.ico" />
 		<meta name="generator" content={Astro.generator} />
-		<meta
-			name="description"
-			content="Personal project index for Warner Tsang."
-		/>
+		<meta name="description" content={description} />
+		{noIndex && <meta name="robots" content="noindex, nofollow" />}
 		<title>{title}</title>
 	</head>
-	<body>
+	<body class={bodyClass}>
 		<slot />
 	</body>
 </html>
