@@ -96,7 +96,12 @@ const controllerStatus = document.querySelector<HTMLElement>('.controller-status
 function pollGamepad(now: number) {
 	frame = 0;
 	const pads = Array.from(navigator.getGamepads?.() ?? []);
-	const pad = pads.find((item) => item?.connected && item.mapping === 'standard');
+	const standardPads = pads.filter((item): item is Gamepad => !!item?.connected && item.mapping === 'standard');
+	// Let any friend take the menu, even with an idle controller in slot one.
+	const pad = standardPads.find((item) =>
+		[0, 12, 13, 14, 15].some((index) => item.buttons[index]?.pressed)
+		|| Math.abs(item.axes[0] ?? 0) > .55 || Math.abs(item.axes[1] ?? 0) > .55,
+	) ?? standardPads[0];
 	if (controllerStatus) controllerStatus.textContent = pad ? 'Gamepad connected · A to play' : 'Gamepad welcome';
 	if (!pad) return;
 	if (!document.hidden && document.hasFocus()) {
