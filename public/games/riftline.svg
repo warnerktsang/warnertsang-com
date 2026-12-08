@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400">
+<defs><pattern id="g" width="60" height="30" patternUnits="userSpaceOnUse"><path d="m0 15 30-15 30 15-30 15z" fill="none" stroke="#46545e" stroke-width=".7"/></pattern><radialGradient id="s"><stop stop-color="#4f6470"/><stop offset="1" stop-color="#263540"/></radialGradient></defs>
+<path fill="url(#s)" d="M0 0h640v400H0z"/><path fill="url(#g)" d="M0 0h640v400H0z"/>
+<g fill="#24313e"><path d="m0 36 98-31 82 55-10 43-95 22L0 97zm453 295 72-48 115 21v96H469zM0 332l68-46 61 39-3 75H0z"/></g>
+<ellipse cx="313" cy="238" rx="117" ry="53" fill="#75bcca" opacity=".15"/>
+<path d="m211 195 100-50 108 55v60l-102 52-106-55z" fill="#495f6d"/><path d="m211 195 100 51 108-46-108-55z" fill="#849799"/><path d="m317 246 102-46v60l-102 52z" fill="#354e5f"/><path d="m237 188 75-37 73 39-73 35z" fill="#a5afb0"/><path d="m263 182 49-25 49 25-49 24z" fill="#466071"/><path d="M291 181v-52l21-10 21 10v52l-21 11z" fill="#78979c"/><path d="m291 129 21 11 21-11-21-10z" fill="#c9d5cc"/><path d="M304 110h16v18h-16z" fill="#9bdfd7"/><path d="m231 229 17 8v17l-17-8zm29 15 17 8v17l-17-8zm81 11 21-9v12l-21 10zm34-16 23-10v12l-23 11z" fill="#78d3d6"/>
+<g fill="#71c1d1" stroke="#b2e8e1" stroke-width="2"><path d="m105 209 7-37 10 12 9-25 10 46-17 14zm18 1 16-49 15 17 10 41-25 6zm363-47 8-44 12 17 10-32 12 50-18 18zm24 4 17-41 14 9 12 40-28 8z"/></g>
+<g stroke="#253845" stroke-width="3"><path d="m159 294 23-13 23 13-22 14z" fill="#92b0a4"/><path d="m159 294 24 14 22-14v17l-22 13-24-13z" fill="#567887"/><path d="m176 288 17-24 9 6-16 26z" fill="#a5bca9"/>
+<path d="m422 314 23-13 23 13-22 14z" fill="#92b0a4"/><path d="m422 314 24 14 22-14v17l-22 13-24-13z" fill="#567887"/><path d="m439 308 17-24 9 6-16 26z" fill="#a5bca9"/></g>
+<path d="m193 277 49-29m145 31 50 25" stroke="#acd7c2" stroke-width="2" stroke-dasharray="4 6" opacity=".7"/>
+<g fill="#abc7b3"><circle cx="360" cy="95" r="2"/><circle cx="164" cy="119" r="2"/><circle cx="456" cy="236" r="2"/></g>
+</svg>
