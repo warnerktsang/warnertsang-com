@@ -48,6 +48,13 @@ function moveSelection(direction: string) {
 document.addEventListener('keydown', (event) => {
 	if (event.altKey || event.ctrlKey || event.metaKey) return;
 	const active = document.activeElement;
+	// A keyboard user can enter the filtered lineup directly, without tabbing
+	// through every remaining category button first.
+	if (active instanceof HTMLButtonElement && filters.includes(active) && event.key === 'ArrowDown') {
+		event.preventDefault();
+		focusCard(cards.find((card) => !card.hidden));
+		return;
+	}
 	if (active !== document.body && active?.id !== 'games' && !grid?.contains(active)) return;
 	if (['ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown'].includes(event.key)) {
 		event.preventDefault();
