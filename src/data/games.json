@@ -1,17 +1,5 @@
 [
   {
-    "id": "skybreak-arena",
-    "title": "Skybreak Arena",
-    "description": "One arena. Four friends. Absolutely no mercy.",
-    "genre": "Platform fighter",
-    "players": "1–4 players",
-    "category": "multiplayer",
-    "artwork": "/games/skybreak.svg",
-    "status": "live",
-    "liveUrl": "https://skybreak-arena-six.vercel.app",
-    "order": 1
-  },
-  {
     "id": "temple-run",
     "title": "Temple Run 3D",
     "description": "Ancient ruins. Questionable turns. Just keep running.",
@@ -21,11 +9,11 @@
     "artwork": "/games/temple.svg",
     "status": "live",
     "liveUrl": "https://party-games-inky.vercel.app",
-    "order": 2
+    "order": 1
   },
   {
     "id": "sunset-city",
-    "title": "Sunset City",
+    "title": "GTA: Sunset City",
     "description": "The city is yours. The traffic laws are optional.",
     "genre": "3D sandbox",
     "players": "1 player",
@@ -33,54 +21,6 @@
     "artwork": "/games/sunset.svg",
     "status": "live",
     "liveUrl": "https://gta-city-silk.vercel.app",
-    "order": 3
-  },
-  {
-    "id": "maplequest",
-    "title": "MapleQuest",
-    "description": "A little adventure. A lot of monsters. One more quest.",
-    "genre": "Fantasy RPG",
-    "players": "1 player",
-    "category": "adventure",
-    "artwork": "/games/maple.svg",
-    "status": "live",
-    "liveUrl": "https://maplequest-rho.vercel.app",
-    "order": 4
-  },
-  {
-    "id": "wildbound",
-    "title": "Wildbound",
-    "description": "Meet your next companion. Take on the wild.",
-    "genre": "Creature RPG",
-    "players": "1 player",
-    "category": "adventure",
-    "artwork": "/games/wildbound.svg",
-    "status": "live",
-    "liveUrl": "https://wildbound-eight.vercel.app",
-    "order": 5
-  },
-  {
-    "id": "blockwild",
-    "title": "Blockwild",
-    "description": "A world of blocks. An unreasonable number of possibilities.",
-    "genre": "Voxel sandbox",
-    "players": "1 player",
-    "category": "adventure",
-    "artwork": "/games/blockwild.svg",
-    "status": "live",
-    "liveUrl": "https://blockwild-minecraft.vercel.app",
-    "order": 6
-  },
-  {
-    "id": "riftline",
-    "title": "Riftline",
-    "description": "Build your base. Command your army. Own the map.",
-    "genre": "Real-time strategy",
-    "players": "1 player",
-    "category": "strategy",
-    "artwork": "/games/riftline.svg",
-    "status": "live",
-    "liveUrl": "https://starcraft-kappa.vercel.app/",
-    "order": 7
+    "order": 2
   }
 ]
