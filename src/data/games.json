@@ -1,7 +1,7 @@
 [
   {
     "id": "temple-run",
-    "title": "Temple Run 3D",
+    "title": "Jason Runs",
     "description": "Ancient ruins. Questionable turns. Just keep running.",
     "genre": "Endless runner",
     "players": "1 player",
@@ -13,14 +13,25 @@
   },
   {
     "id": "sunset-city",
-    "title": "GTA: Sunset City",
+    "title": "Jason Larps",
     "description": "The city is yours. The traffic laws are optional.",
     "genre": "3D sandbox",
-    "players": "1 player",
+    "players": "1–2 players",
     "category": "adventure",
     "artwork": "/games/sunset.svg",
     "status": "live",
     "liveUrl": "https://gta-city-silk.vercel.app",
     "order": 2
+  },
+  {
+    "id": "jason-fights",
+    "title": "Jason Fights",
+    "description": "Fight night is coming. Gloves up.",
+    "genre": "Muay Thai",
+    "players": "Coming soon",
+    "category": "multiplayer",
+    "artwork": "/games/fights.svg",
+    "status": "building",
+    "order": 3
   }
 ]
