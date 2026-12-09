@@ -26,12 +26,13 @@
   {
     "id": "jason-fights",
     "title": "Jason Fights",
-    "description": "Fight night is coming. Gloves up.",
+    "description": "Muay Thai on an LIC rooftop. Gloves up.",
     "genre": "Muay Thai",
-    "players": "Players TBA",
+    "players": "1–2 local players + CPU",
     "category": "multiplayer",
     "artwork": "/games/fights.svg",
-    "status": "building",
+    "status": "live",
+    "liveUrl": "https://jason-fights.vercel.app",
     "order": 3
   }
 ]
