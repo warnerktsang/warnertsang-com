@@ -55,12 +55,13 @@ const filters = [
 					<h2 id="library-title">Tonight’s lineup <span class="game-count">{String(games.length).padStart(2, '0')}</span></h2>
 					<p class="live-summary"><span class="live-dot"></span>{liveCount} ready to play{buildingCount > 0 && <span> · {buildingCount} building now</span>}</p>
 				</div>
-				<div class="filter-bar" aria-label="Filter games" role="group" hidden>
+				<p class="library-intro">Play Jason Runs for inspiration. Then ask games bot to build your own game—2D or 3D, anything goes.</p>
+				{games.length > 1 && <div class="filter-bar" aria-label="Filter games" role="group" hidden>
 					{filters.map(([value, label]) => <button type="button" class="filter" data-filter={value} aria-pressed={value === 'all'}>{label}</button>)}
 					<span class="filter-hint">A little something for everyone.</span>
-				</div>
+				</div>}
 				<p id="filter-status" class="sr-only" role="status" aria-live="polite"></p>
-				<div class="game-grid">
+				<div class:list={['game-grid', { 'is-single': games.length === 1 }]}>
 					{games.map(({ id, data: game }, index) => {
 						const Tag = game.status === 'live' ? 'a' : 'article';
 						return (
@@ -133,12 +134,14 @@ const filters = [
 	.library-heading h2 { display: flex; align-items: center; gap: 12px; font-size: 19px; letter-spacing: -.5px; margin: 0; font-weight: 650; }
 	.game-count { border: 1px solid #474d3d; border-radius: 5px; padding: 3px 5px; color: #c5cbb7; font: 10px ui-monospace, monospace; }
 	.live-summary { display: flex; align-items: center; gap: 8px; color: #b9c0ac; font: 11px ui-monospace, monospace; margin: 0; }
+	.library-intro { max-width: 640px; margin: 0 auto 24px; color: #d0d3c7; font-size: 16px; line-height: 1.65; }
 	.filter-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 0 0 23px; }
 	.filter { cursor: pointer; border: 1px solid transparent; border-radius: 5px; padding: 9px 13px; color: #afb6a3; background: transparent; font-size: 11px; font-weight: 550; }
 	.filter[aria-pressed='true'] { background: var(--acid); color: #1c2410; }
 	.filter:hover:not([aria-pressed='true']) { background: #282d21; color: #f4f4e9; }
 	.filter-hint { margin-left: auto; font-size: 11px; color: #929b85; }
 	.game-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 20px; }
+	.game-grid.is-single { grid-template-columns: minmax(0, 1fr); max-width: 640px; margin-inline: auto; }
 	.game-card { min-width: 0; border-radius: 9px; border: 1px solid #353c2d; background: #1e231a; overflow: hidden; transition: transform .18s, border-color .18s; }
 	.game-card:hover, .game-card:focus-visible { border-color: var(--acid); transform: translateY(-4px); }
 	.card-art { aspect-ratio: 1.75; position: relative; background: #252c20; overflow: hidden; }
