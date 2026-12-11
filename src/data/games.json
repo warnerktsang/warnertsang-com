@@ -10,17 +10,5 @@
     "status": "live",
     "liveUrl": "https://party-games-inky.vercel.app",
     "order": 1
-  },
-  {
-    "id": "lucina-smash",
-    "title": "Lucina Smash",
-    "description": "Pick a stage and knock your friends off it in a local platform brawler.",
-    "genre": "Platform fighter",
-    "players": "Up to 4 players",
-    "category": "multiplayer",
-    "artwork": "/games/lucina-smash.svg",
-    "status": "live",
-    "liveUrl": "https://lucina-smash.vercel.app/",
-    "order": 2
   }
 ]
